@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finestra Smart Touch</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.57/build/spline-viewer.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Finestra<span>Smart</span>Touch</div>
+    <nav>
+      <a href="#prodotto">Prodotto</a>
+      <a href="#funzioni">Funzioni</a>
+      <a href="#mercato">Mercato</a>
+      <a href="#costi">Costi</a>
+      <a href="#team">Team</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="hero-text">
+        <p class="tag">Concept high-tech per smart home</p>
+        <h1>Finestra Smart Touch</h1>
+        <h2>Una finestra. Uno schermo. Una casa intelligente.</h2>
+        <p>
+          Una finestra intelligente che mantiene la trasparenza del vetro e,
+          quando serve, si trasforma in display touch per TV, domotica,
+          informazioni e intrattenimento.
+        </p>
+        <div class="hero-buttons">
+          <a href="#prodotto" class="btn primary">Scopri il prodotto</a>
+          <a href="#demo" class="btn secondary">Prova la demo 3D</a>
+        </div>
+      </div>
+
+      <div class="hero-card" id="demo">
+        <div class="model-toolbar">
+          <span>Demo 3D interattiva</span>
+          <small>Muovi il modello con il mouse</small>
+        </div>
+
+        <!-- IMPORTANTE:
+             Sostituisci il link qui sotto con il link Spline Embed/Viewer che ottieni da:
+             Spline → Export → Code → Viewer → copia URL .splinecode
+        -->
+        <spline-viewer
+          class="spline-model"
+          url="https://prod.spline.design/xTk1GfvlgaJz77up/scene.splinecode">
+        </spline-viewer>
+
+        <div class="fallback">
+          Se il modello 3D non appare, inserisci il link Spline corretto nel file index.html.
+        </div>
+      </div>
+    </section>
+
+    <section id="prodotto" class="section reveal">
+      <div class="section-title">
+        <p>Il prodotto</p>
+        <h2>Cos’è la Finestra Smart Touch?</h2>
+      </div>
+      <div class="grid two">
+        <div class="glass-card">
+          <h3>Finestra + display</h3>
+          <p>
+            Il vetro integra un layer touch e una superficie display, permettendo
+            alla finestra di funzionare sia come normale elemento architettonico,
+            sia come schermo interattivo.
+          </p>
+        </div>
+        <div class="glass-card">
+          <h3>Smart home integrata</h3>
+          <p>
+            Tramite connessione Wi‑Fi, la finestra può collegarsi a sistemi domotici,
+            controllare luci, clima, sicurezza e mostrare informazioni utili.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="funzioni" class="section reveal">
+      <div class="section-title">
+        <p>Interazione</p>
+        <h2>Tre modalità di utilizzo</h2>
+      </div>
+
+      <div class="mode-layout">
+        <div class="mode-buttons">
+          <button class="mode active" data-mode="trasparente">Modalità trasparente</button>
+          <button class="mode" data-mode="privacy">Modalità privacy</button>
+          <button class="mode" data-mode="display">Modalità display</button>
+        </div>
+
+        <div class="smart-window" id="smartWindow">
+          <div class="window-ui left">
+            <span>Lights</span>
+            <span>Climate</span>
+            <span>Security</span>
+            <span>Shades</span>
+          </div>
+          <div class="window-ui center">
+            <strong id="modeTitle">Transparent Mode</strong>
+            <small id="modeText">Vista esterna pulita e vetro intelligente.</small>
+          </div>
+          <div class="window-ui weather">
+            <strong>25°C</strong>
+            <small>Sunny</small>
+            <small>10:15</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mercato" class="section reveal">
+      <div class="section-title">
+        <p>Analisi di mercato</p>
+        <h2>Un prodotto per il segmento premium/high‑tech</h2>
+      </div>
+      <div class="grid three">
+        <div class="glass-card">
+          <h3>Smart glass</h3>
+          <p>Il mercato offre già vetri regolabili trasparenti/opachi, utili per privacy, luce e comfort.</p>
+        </div>
+        <div class="glass-card">
+          <h3>Domotica</h3>
+          <p>La crescita delle smart home crea interesse verso prodotti connessi e integrati nell’ambiente.</p>
+        </div>
+        <div class="glass-card">
+          <h3>Differenziazione</h3>
+          <p>La nostra proposta unisce smart glass, display, touch e controllo domotico in un unico oggetto.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-title">
+        <p>Componenti</p>
+        <h2>Struttura del prodotto</h2>
+      </div>
+      <div class="components">
+        <div>Vetro smart touch</div>
+        <div>Modulo elettronico</div>
+        <div>Sistema Wi‑Fi</div>
+        <div>Alimentazione</div>
+        <div>Telaio strutturale</div>
+        <div>App e controllo</div>
+      </div>
+    </section>
+
+    <section id="costi" class="section reveal">
+      <div class="section-title">
+        <p>Ripartizione costi</p>
+        <h2>Stima economica del progetto</h2>
+      </div>
+      <div class="cost-grid">
+        <div class="cost-card">
+          <span>Costi diretti</span>
+          <strong>2.800 €</strong>
+        </div>
+        <div class="cost-card">
+          <span>Costi indiretti</span>
+          <strong>1.250 €</strong>
+        </div>
+        <div class="cost-card total">
+          <span>Costo totale stimato</span>
+          <strong>4.050 €</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section reveal">
+      <div class="section-title">
+        <p>Team</p>
+        <h2>Realizzato da</h2>
+      </div>
+      <div class="team-card">
+        <h3>Siciliani Davide · Demaio Morgan · Rizzo Giuseppe</h3>
+        <p>Classe 5H · A.S. 2025-2026</p>
+        <p>Docenti: Donegnai-Ciliberto · Tancredi Carlo</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Finestra Smart Touch — progetto scolastico 2025-2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
